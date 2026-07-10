@@ -43,8 +43,8 @@ La `key` ayuda a React a identificar cada elemento de una lista. Esto permite ac
 
 ### d) Enlace del repositorio de GitHub
 
-Pendiente: pegar aqui el enlace del repositorio `t3_act5_react`.
+https://github.com/AngelGabrielAntonioMendez/t3_act5_react.git
 
 ### e) Enlace del proyecto desplegado en GitHub Pages
 
-Pendiente: pegar aqui el enlace de GitHub Pages.
+https://angelgabrielantoniomendez.github.io/t3_act5_react/
